@@ -23,6 +23,7 @@ PEPEMUSK is a community-driven memecoin on BNB Chain launched in February 2025. 
 - **Official X:** https://x.com/pepexmusk (`@pepexmusk`)
 - **Telegram (Global):** https://t.me/PepeMusk_family
 - **Telegram (CN):** https://t.me/PepeMuskfamily
+- **Telegram (Announcements):** https://t.me/PepeMuskAnn
 - **CoinMarketCap:** https://coinmarketcap.com/currencies/pepemusk/
 - **CoinGecko:** https://www.coingecko.com/en/coins/pepemusk
 - **DexScreener:** https://dexscreener.com/bsc/0x4a064da31b78e229129ce8e887e5a0f332a36fa3
