@@ -28,10 +28,11 @@ PEPEMUSK is a community-driven memecoin on BNB Chain launched in February 2025. 
 - **CoinGecko:** https://www.coingecko.com/en/coins/pepemusk
 - **DexScreener:** https://dexscreener.com/bsc/0x4a064da31b78e229129ce8e887e5a0f332a36fa3
 
-## Community Progress
+## Community Roadmap & Progress
 
-See [`CHANGELOG.md`](./CHANGELOG.md) for ongoing community updates and milestones.
+- **Community Roadmap:** See [`ROADMAP.md`](./ROADMAP.md) for phased community milestones, official exchange listing targets, and the 34-Tesla Community Builder Incentive Program.
+- **Progress Log:** See [`CHANGELOG.md`](./CHANGELOG.md) for ongoing community updates and milestones.
 
 ## Disclaimer
 
-$PEPEMUSK is a community-driven memecoin with no intrinsic value or expectation of financial return. It is not affiliated with, endorsed by, or associated with Elon Musk. Always verify the smart contract address directly before interacting on-chain.
+$PEPEMUSK is a community-driven memecoin with no intrinsic value or expectation of financial return. It is not affiliated with, endorsed by, or associated with Tesla or Elon Musk. Always verify the smart contract address directly before interacting on-chain.
